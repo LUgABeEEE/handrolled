@@ -1,5 +1,7 @@
 # handrolled
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 **Hand-rolled, stdlib-only replacements for things you would normally `pip install`.**
 
 Every module here exists for the same reason: the obvious solution adds a dependency,
