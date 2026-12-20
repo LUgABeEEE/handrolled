@@ -71,4 +71,4 @@ Offline, dependency-free, no fixtures to download.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
